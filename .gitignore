@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+dist/
+build/
+*.spec
+*.pdf
+nombres_a_buscar.txt
+*_reporte.txt
+.claude/

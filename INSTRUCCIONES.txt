@@ -1,0 +1,140 @@
+================================================================================
+MARCADOR DE PDF - IESS CONSOLIDADO DE PLANILLAS
+================================================================================
+
+DESCRIPCIÓN:
+Este programa marca con amarillo los nombres de personas en un PDF del IESS.
+Genera un reporte detallado indicando qué nombres se encontraron y cuáles no.
+
+================================================================================
+REQUISITOS:
+================================================================================
+
+1. Python 3.6 o superior instalado
+2. Librería PyMuPDF instalada
+
+Para instalar PyMuPDF, ejecuta en la consola:
+   pip install PyMuPDF
+
+================================================================================
+CÓMO USAR EL PROGRAMA:
+================================================================================
+
+PASO 1: Preparar el archivo de nombres
+---------------------------------------
+Crea un archivo de texto (.txt) con los nombres a buscar.
+Formato: Un nombre completo por línea
+
+Ejemplo:
+   ACARO BRAVO JOSE DARIO
+   ACOSTA FLORES ALCI ADONIS
+   AGUILAR ESPINOZA PEDRO NICOLAS
+
+Notas importantes:
+- Escribe los nombres exactamente como aparecen en el PDF
+- Respeta mayúsculas/minúsculas y acentos
+- Puedes agregar comentarios con # al inicio de la línea
+- El orden debe ser: APELLIDO1 APELLIDO2 NOMBRE1 NOMBRE2
+
+
+PASO 2: Ejecutar el programa
+-----------------------------
+Doble clic en: marcar_pdf.py
+
+O desde la consola:
+   python marcar_pdf.py
+
+
+PASO 3: Seleccionar archivos
+-----------------------------
+El programa te pedirá:
+
+1) Archivo TXT con nombres a buscar
+   → Selecciona tu archivo de texto con los nombres
+
+2) Archivo PDF a marcar
+   → Selecciona el PDF del IESS (iessPdf.pdf o similar)
+
+3) Dónde guardar el PDF marcado
+   → Elige la ubicación y nombre del archivo de salida
+   → Por defecto sugiere: "iessPdf_marcado.pdf"
+
+
+PASO 4: Revisar resultados
+---------------------------
+El programa generará 2 archivos:
+
+1) PDF_marcado.pdf
+   → Tu PDF con los nombres marcados en AMARILLO
+
+2) PDF_marcado_reporte.txt
+   → Reporte detallado con:
+     - Nombres encontrados y en qué página
+     - Nombres NO encontrados (errores)
+     - Estadísticas del proceso
+     - Porcentaje de éxito
+
+================================================================================
+INTERPRETACIÓN DEL REPORTE:
+================================================================================
+
+✓ NOMBRES MARCADOS EXITOSAMENTE:
+  Lista de nombres que se encontraron y marcaron en el PDF
+
+⚠ ERRORES - NOMBRES NO ENCONTRADOS:
+  Nombres que NO se pudieron encontrar en el PDF
+
+  Posibles causas:
+  - El nombre no existe en el PDF
+  - Diferencias en la escritura (acentos, espacios)
+  - El nombre está escrito diferente
+  - Falta algún apellido o nombre
+
+ESTADO FINAL:
+  - ✓ Éxito: Todos los nombres fueron marcados
+  - ⚠ Advertencias: Algunos nombres no se encontraron
+  - ✗ Error: Problemas graves en el proceso
+
+================================================================================
+EJEMPLO DE USO:
+================================================================================
+
+1. Tengo el PDF: "iessPdf.pdf"
+
+2. Creo archivo: "mis_empleados.txt" con:
+   ACARO BRAVO JOSE DARIO
+   ACOSTA FLORES ALCI ADONIS
+   AGUIRRE MEZA HENRRY VLADIMIR
+
+3. Ejecuto el programa: python marcar_pdf.py
+
+4. Selecciono archivos cuando me los pida
+
+5. Obtengo:
+   - iessPdf_marcado.pdf (con nombres en amarillo)
+   - iessPdf_marcado_reporte.txt (con estadísticas)
+
+================================================================================
+SOLUCIÓN DE PROBLEMAS:
+================================================================================
+
+Error: "ModuleNotFoundError: No module named 'fitz'"
+Solución: Instala PyMuPDF con: pip install PyMuPDF
+
+Error: "No se encontró el nombre X"
+Solución: Verifica que el nombre esté escrito exactamente igual que en el PDF
+
+El programa no abre ventanas
+Solución: Ejecuta desde la consola para ver mensajes de error
+
+================================================================================
+CONTACTO Y SOPORTE:
+================================================================================
+
+Si tienes problemas, verifica:
+1. Python está instalado correctamente
+2. PyMuPDF está instalado (pip install PyMuPDF)
+3. Los nombres están escritos correctamente
+4. El PDF no está protegido o bloqueado
+
+================================================================================

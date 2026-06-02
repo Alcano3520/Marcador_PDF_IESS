@@ -1,0 +1,4 @@
+MARCADOR PDF IESS
+=================
+Herramienta para resaltar/marcar nombres de empleados
+en documentos PDF consolidados del IESS.
